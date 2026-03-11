@@ -26,10 +26,11 @@ public class QuickServeApp {
         System.out.printf("Price per Item: R%.2f%n", order.getPricePerItem());
         System.out.println();
         System.out.printf("Subtotal: R%.2f%n", order.calculateSubtotal());
+        System.out.printf("Discount Applied: R%.2f%n", order.calculateDiscount());
         System.out.printf("VAT (15%%): R%.2f%n", order.calculateVAT());
         System.out.printf("Total: R%.2f%n", order.calculateTotal());
         System.out.println();
         System.out.println("Thank you for your order!");
         System.out.println("--------------------------------");
     }
-}
+}0
